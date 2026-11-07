@@ -2,7 +2,7 @@
   "$schema": "https://railway.com/railway.schema.json",
   "build": { "builder": "DOCKERFILE", "dockerfilePath": "Dockerfile" },
   "deploy": {
-    "preDeployCommand": "alembic upgrade head",
+    "preDeployCommand": ["alembic upgrade head"],
     "startCommand": "python -m app.main",
     "numReplicas": 1,
     "restartPolicyType": "ON_FAILURE",
