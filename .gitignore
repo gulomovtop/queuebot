@@ -1,6 +1,24 @@
+# Virtual environment
 .venv/
-__pycache__/
-*.pyc
+venv/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing
 .pytest_cache/
+
+# Local database
 .localdb/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
